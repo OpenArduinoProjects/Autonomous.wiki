@@ -1,0 +1,1 @@
+Note the sensors used and their physical configurations.

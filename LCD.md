@@ -1,0 +1,1 @@
+Note the use of the LCD component.
